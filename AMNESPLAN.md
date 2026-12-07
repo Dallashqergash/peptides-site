@@ -16,6 +16,7 @@ Baserad på svenska Google-sökförslag (november 2026). Den veckovisa rutinen v
 - Proteinbehov – hur mycket protein behöver man egentligen? (proteinrik mat, protein i ägg)
 
 ## Publicerat
+- 2026-12-07 – Zink och C-vitamin mot förkylning – fungerar det, och vad säger forskningen? (`src/blogg/zink-och-c-vitamin-mot-forkylning.md`) – sökord: zink förkylning, zink mot förkylning, zink sugtablett förkylning, zink c vitamin förkylning, c vitamin förkylning
 - 2026-11-30 – Vinterdepression: symtom, orsaker och vad som hjälper – ljusterapi, D-vitamin och behandling (`src/blogg/vinterdepression.md`) – sökord: vinterdepression, vinterdepression symtom, vinterdepression behandling, vinterdepression vitaminer, vinterdepression d vitamin
 - 2026-11-24 – Magnesium och sömn: glycinat, citrat – vilken form är bäst, och fungerar det? (`src/blogg/magnesium-och-somn.md`)
 - 2026-11-22 – D-vitamin på vintern: vem behöver tillskott – och hur mycket? (`src/blogg/d-vitamin-pa-vintern.md`)
