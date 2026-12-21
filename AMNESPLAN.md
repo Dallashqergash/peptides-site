@@ -15,6 +15,7 @@ Baserad på svenska Google-sökförslag (november 2026). Den veckovisa rutinen v
 - Proteinbehov – hur mycket protein behöver man egentligen? (proteinrik mat, protein i ägg)
 
 ## Publicerat
+- 2026-12-21 – Halsbränna – vad hjälper? Råden inför julbordet och vad forskningen visar (`src/blogg/halsbranna-vad-hjalper.md`) – sökord: halsbränna vad hjälper, halsbränna vad göra, halsbränna vad undvika, halsbränna mat att undvika
 - 2026-12-14 – Vad händer i kroppen när man slutar dricka alkohol? Vecka för vecka (`src/blogg/vad-hander-nar-man-slutar-dricka-alkohol.md`) – sökord: vad händer i kroppen när man slutar dricka alkohol vecka för vecka, … dag för dag, sluta dricka alkohol vad händer i kroppen, vit januari
 - 2026-12-07 – Zink och C-vitamin mot förkylning – fungerar det, och vad säger forskningen? (`src/blogg/zink-och-c-vitamin-mot-forkylning.md`) – sökord: zink förkylning, zink mot förkylning, zink sugtablett förkylning, zink c vitamin förkylning, c vitamin förkylning
 - 2026-11-30 – Vinterdepression: symtom, orsaker och vad som hjälper – ljusterapi, D-vitamin och behandling (`src/blogg/vinterdepression.md`) – sökord: vinterdepression, vinterdepression symtom, vinterdepression behandling, vinterdepression vitaminer, vinterdepression d vitamin
