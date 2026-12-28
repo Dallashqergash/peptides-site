@@ -7,7 +7,6 @@ Baserad på svenska Google-sökförslag (november 2026). Den veckovisa rutinen v
 - Melatonin – receptfritt, dosering och biverkningar (melatonin receptfritt, melatonin biverkningar, melatonin barn)
 - Järnbrist – symtom, järnbrist utan anemi och behandling (järnbrist symtom, järnbrist utan anemi)
 - B12-brist – symtom, vilka som riskerar brist och tabletter vs injektion (b12 brist symtom, b12 injektion)
-- Intermittent fasta – vad säger forskningen? (intermittent fasta fördelar, intermittent fasta kvinnor, 14/10)
 - Ashwagandha – kortisol, stress och biverkningar (ashwagandha bra för, ashwagandha biverkningar)
 - Wegovy eller Mounjaro – skillnader förklarade (wegovy eller mounjaro, wegovy tabletter) – utan pris-/köpråd
 - Omega-3 – vad är det bra för? (omega 3 bra för, omega 3 gravid)
@@ -15,6 +14,7 @@ Baserad på svenska Google-sökförslag (november 2026). Den veckovisa rutinen v
 - Proteinbehov – hur mycket protein behöver man egentligen? (proteinrik mat, protein i ägg)
 
 ## Publicerat
+- 2026-12-28 – Intermittent fasta: fungerar 16:8 och 5:2? Det här säger forskningen (`src/blogg/intermittent-fasta-16-8-och-5-2.md`) – sökord: intermittent fasta, periodisk fasta, intermittent fasta fördelar, intermittent fasta forskning, intermittent fasta kvinnor, 16 8 fasta
 - 2026-12-21 – Halsbränna – vad hjälper? Råden inför julbordet och vad forskningen visar (`src/blogg/halsbranna-vad-hjalper.md`) – sökord: halsbränna vad hjälper, halsbränna vad göra, halsbränna vad undvika, halsbränna mat att undvika
 - 2026-12-14 – Vad händer i kroppen när man slutar dricka alkohol? Vecka för vecka (`src/blogg/vad-hander-nar-man-slutar-dricka-alkohol.md`) – sökord: vad händer i kroppen när man slutar dricka alkohol vecka för vecka, … dag för dag, sluta dricka alkohol vad händer i kroppen, vit januari
 - 2026-12-07 – Zink och C-vitamin mot förkylning – fungerar det, och vad säger forskningen? (`src/blogg/zink-och-c-vitamin-mot-forkylning.md`) – sökord: zink förkylning, zink mot förkylning, zink sugtablett förkylning, zink c vitamin förkylning, c vitamin förkylning
